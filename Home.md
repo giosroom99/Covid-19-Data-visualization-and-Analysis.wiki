@@ -16,7 +16,7 @@ Display covid-19 data for every continent and most their countries.
 
 [MySQL Server](https://github.com/Moodkiller20/Covid-Case-Tracker./wiki/MySQL-Server)
 
-Grafana Server
+[Grafana Server](https://github.com/Moodkiller20/Covid-Case-Tracker./wiki/Grafana-Server)
 
 Email: giosroom@gmail.com to request access to view dashboard. 
 
