@@ -1,0 +1,27 @@
+# Covid-19 Data analysis and Visualization -Web based app.
+### Features: 
+Display covid-19 data for every continent and most their countries. 
+* Case status: Confirmed, Deaths, and Recovered
+* Total Populations per country and continents
+* Map view and other useful charts.
+
+### Technology used in this Project:
+* MySQL database cloud hosted
+* STMP mail server cloud hosted
+* Linux Virtual Machine cloud hosted
+* Grafana Server cloud hosted
+* NGINX web server
+
+A Python Program (Script) runs every day at certain times to fetch all covid-19 data from an Open-Source API. 
+The python program also runs a mail server to send email update when a certain event occurs in the backend. 
+
+The MySQL data stores data fetched by the python scripts remotely.
+
+Grafana helps analyze and visualize data store in the database. The Grafana server is hosted on Linux virtual machine in the cloud. 
+The dashboard is accessible through giosroom.space while using NGINX as a webserver.
+
+Email: giosroom@gmail.com to request access to view dashboard. 
+
+Sample Dashboard
+![Dashboard](https://github.com/Moodkiller20/Covid-Case-Tracker./blob/main/Grafana/Africa/Africa%20Detail%20view%20.png)
+
