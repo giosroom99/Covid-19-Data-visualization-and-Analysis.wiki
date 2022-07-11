@@ -12,13 +12,11 @@ Display covid-19 data for every continent and most their countries.
 * Grafana Server cloud hosted
 * NGINX web server
 
-A Python Program (Script) runs every day at certain times to fetch all covid-19 data from an Open-Source API. 
-The python program also runs a mail server to send email update when a certain event occurs in the backend. 
+[Python Program](https://github.com/Moodkiller20/Covid-Case-Tracker./wiki/Python-Program)
 
-The MySQL data stores data fetched by the python scripts remotely.
+MySQL Server
 
-Grafana helps analyze and visualize data store in the database. The Grafana server is hosted on Linux virtual machine in the cloud. 
-The dashboard is accessible through giosroom.space while using NGINX as a webserver.
+Grafana Server
 
 Email: giosroom@gmail.com to request access to view dashboard. 
 
