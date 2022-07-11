@@ -14,7 +14,7 @@ Display covid-19 data for every continent and most their countries.
 
 [Python Program](https://github.com/Moodkiller20/Covid-Case-Tracker./wiki/Python-Program)
 
-MySQL Server
+[MySQL Server](https://github.com/Moodkiller20/Covid-Case-Tracker./wiki/MySQL-Server)
 
 Grafana Server
 
