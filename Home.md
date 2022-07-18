@@ -23,6 +23,9 @@ Email: giosroom@gmail.com to request access to view the dashboard.
 
 
 # Sample Dashboards
+![image](https://user-images.githubusercontent.com/61130107/179611621-e465b3ef-4365-4b07-83ec-16199e663a38.png)
+
+
 ### [Africa](https://snapshots.raintank.io/dashboard/snapshot/OWVvPMQMCkvlxg5m2hCEfYuU2yDI7T5x)
 ![Africa Dashboard](https://user-images.githubusercontent.com/61130107/178886166-98306692-1e75-4da5-9659-67d153e206d9.png)
 
