@@ -1,4 +1,5 @@
 # Covid-19 Data analysis and Visualization -Web based app.
+![image](https://user-images.githubusercontent.com/61130107/179611621-e465b3ef-4365-4b07-83ec-16199e663a38.png)
 ### Features: 
 Display covid-19 data for every continent and most their countries. 
 * Case status: Confirmed, Deaths, and Recovered
@@ -23,7 +24,8 @@ Email: giosroom@gmail.com to request access to view the dashboard.
 
 
 # Sample Dashboards
-![image](https://user-images.githubusercontent.com/61130107/179611621-e465b3ef-4365-4b07-83ec-16199e663a38.png)
+
+![image](https://user-images.githubusercontent.com/61130107/179612801-8db77b41-b5b9-438c-a460-4184057835a0.png)
 
 
 ### [Africa](https://snapshots.raintank.io/dashboard/snapshot/OWVvPMQMCkvlxg5m2hCEfYuU2yDI7T5x)
