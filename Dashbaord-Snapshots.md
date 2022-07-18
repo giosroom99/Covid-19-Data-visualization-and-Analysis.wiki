@@ -1,6 +1,7 @@
 # Snapshots
 ![image](https://user-images.githubusercontent.com/61130107/179611696-5500c441-c3cd-4a18-859b-fe39018dd3dd.png)
 
+![image](https://user-images.githubusercontent.com/61130107/179612739-c403dcc8-e476-4763-9460-a2afeab98424.png)
 
 
 ### [Africa](https://snapshots.raintank.io/dashboard/snapshot/OWVvPMQMCkvlxg5m2hCEfYuU2yDI7T5x)
